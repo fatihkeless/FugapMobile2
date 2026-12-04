@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2456859098640346648
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2456859098640346650}
+  - component: {fileID: 2456859098640346651}
+  m_Layer: 0
+  m_Name: PlayerNew
+  m_TagString: Player
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2456859098640346650
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2456859098640346648}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.77197266, y: 1.1469727, z: -3.473}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4021695820536850387}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2456859098640346651
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2456859098640346648}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2eeb0e19851d9004eb4a39009f0cd73f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ballPrefab: {fileID: 5728677123274342504, guid: e3974623b3c8b6642b8217f1b804f39c, type: 3}
+  spawnPos: {fileID: 0}
+  currentMaterial: {fileID: 2100000, guid: 8b46a15c3cc536a4c9b22a5edbff605e, type: 2}
+  time: 0
+  timer: 0.5
+  ball: {fileID: 0}
+  timerBool: 0
+  weapon: {fileID: 0}
+  WeaponList:
+  - {fileID: 79527170344676842, guid: d93236c306d301c4c889249e3fa725a4, type: 3}
+  - {fileID: 4209551696207322448, guid: b6259a19792d8d244807ac1e82f6a8f0, type: 3}
+  - {fileID: 8881286656055024964, guid: 1d39497de6a00a54bbc54b9ea36c9fe8, type: 3}
+  - {fileID: 2835579692268391418, guid: 6d79a65e4e4b22046bfc97343105c362, type: 3}
+  character: {fileID: 0}
+  CharacterList:
+  - {fileID: 488612655845083715, guid: bf0660a7b41a966448638741c8586fcc, type: 3}
+  - {fileID: 1326115391991499537, guid: e6a22e1c468ce4838aa1238eb3723771, type: 3}
+  _joystick: {fileID: 0}
+  click: {fileID: 8300000, guid: 65da172b1124fbf4391630162c3656c2, type: 3}
+  projectileThrow: {fileID: 0}
+  _lineRenderer: {fileID: 0}
+--- !u!1 &6537202482057514702
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4021695820536850387}
+  m_Layer: 0
+  m_Name: PlayerSpawnPos
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4021695820536850387
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6537202482057514702}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.009708494, y: -0.42, z: 0.27031994}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2456859098640346650}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

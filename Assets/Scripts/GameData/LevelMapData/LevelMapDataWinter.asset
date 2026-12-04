@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80a5ccda10a72584eaa49f9166731c26, type: 3}
+  m_Name: LevelMapDataWinter
+  m_EditorClassIdentifier: 
+  LevelMapData:
+  - pos: {x: 226, y: -867}
+  - pos: {x: 347, y: -771}
+  - pos: {x: 412, y: -632}
+  - pos: {x: 340, y: -519}
+  - pos: {x: 229, y: -452}
+  - pos: {x: 84, y: -423}
+  - pos: {x: -77, y: -393}
+  - pos: {x: -193, y: -339}
+  - pos: {x: -306, y: -297}
+  - pos: {x: -388, y: -118}
+  - pos: {x: -297, y: 2}
+  - pos: {x: -177, y: 72}
+  - pos: {x: 54, y: 128}
+  - pos: {x: 278, y: 202}
+  - pos: {x: 409, y: 412}
+  - pos: {x: 316, y: 475}
+  - pos: {x: 188, y: 490}
+  - pos: {x: 66, y: 506}
+  - pos: {x: -57, y: 519}
+  - pos: {x: -174, y: 551}

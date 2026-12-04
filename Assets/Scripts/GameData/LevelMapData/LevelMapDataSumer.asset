@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80a5ccda10a72584eaa49f9166731c26, type: 3}
+  m_Name: LevelMapDataSumer
+  m_EditorClassIdentifier: 
+  LevelMapData:
+  - pos: {x: 307, y: -859}
+  - pos: {x: 116, y: -734}
+  - pos: {x: -135, y: -686}
+  - pos: {x: -369, y: -658}
+  - pos: {x: -184, y: -508}
+  - pos: {x: 33, y: -450}
+  - pos: {x: 266, y: -373}
+  - pos: {x: 423, y: -254}
+  - pos: {x: 156, y: -123}
+  - pos: {x: -32, y: -99}
+  - pos: {x: -199, y: -42}
+  - pos: {x: -277, y: 118}
+  - pos: {x: -269, y: 267}
+  - pos: {x: -59, y: 296}
+  - pos: {x: 113, y: 335}
+  - pos: {x: 273, y: 407}
+  - pos: {x: 412, y: 488}
+  - pos: {x: 134, y: 687}
+  - pos: {x: -105, y: 640}
+  - pos: {x: -254, y: 749}

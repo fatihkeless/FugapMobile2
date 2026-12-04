@@ -1,0 +1,4381 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &112606694557742316
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5777775466359939284}
+  - component: {fileID: 2214287485561410778}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geobeden
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5777775466359939284
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 112606694557742316}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &2214287485561410778
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 112606694557742316}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: ff4a76daf92a25f4ebac7d69607783ec, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: -7746059953392461962, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.2966191, y: 0.046473816, z: -0.0047135204}
+    m_Extent: {x: 0.4986348, y: 0.30355883, z: 0.31108993}
+  m_DirtyAABB: 0
+--- !u!1 &117962086037713468
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4539208189986374774}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Chest_M
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4539208189986374774
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 117962086037713468}
+  m_LocalRotation: {x: 0, y: -0, z: -0.012180389, w: 0.99992585}
+  m_LocalPosition: {x: -0.045516443, y: -2.842171e-16, z: 3.73292e-18}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 133117372804979941}
+  - {fileID: 432883070928367519}
+  - {fileID: 3695826862324668540}
+  m_Father: {fileID: 227833500885369982}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &409968697190186630
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6234104894209626136}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Knee_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6234104894209626136
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 409968697190186630}
+  m_LocalRotation: {x: 0.0029340298, y: -0.002378991, z: 0.6298052, w: 0.776744}
+  m_LocalPosition: {x: 0.035714068, y: -1.8365967e-11, z: -3.1388225e-14}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3241573734811992898}
+  m_Father: {fileID: 6833697502220720916}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &436491257708343025
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6016432496146408322}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_ThumbFinger1_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6016432496146408322
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 436491257708343025}
+  m_LocalRotation: {x: -0.37226015, y: 0.22319354, z: -0.36017466, w: 0.8257611}
+  m_LocalPosition: {x: 0.027663942, y: -0.023472132, z: -0.0010167283}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8005573464099930049}
+  m_Father: {fileID: 3244245667407112423}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &656340596493189600
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4356188862913631466}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_MiddleFinger1_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4356188862913631466
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 656340596493189600}
+  m_LocalRotation: {x: 0.0012018093, y: -0.24398142, z: 0.0037763843, w: 0.96977186}
+  m_LocalPosition: {x: 0.058500357, y: 2.1316282e-16, z: -7.105427e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4339216631045592535}
+  m_Father: {fileID: 3244245667407112423}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &810321355146364453
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7776931465728709912}
+  - component: {fileID: 3317024449179241828}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geodil
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7776931465728709912
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 810321355146364453}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &3317024449179241828
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 810321355146364453}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: ff4a76daf92a25f4ebac7d69607783ec, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 3718430059630974712, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.29764748, y: 0.20975685, z: -0.0042416006}
+    m_Extent: {x: 0.019625485, y: 0.04596942, z: 0.04570006}
+  m_DirtyAABB: 0
+--- !u!1 &821873745035703116
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7277344827100858462}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Elbow_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7277344827100858462
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 821873745035703116}
+  m_LocalRotation: {x: 0.07657858, y: 0.04231187, z: -0.48176268, w: 0.87192327}
+  m_LocalPosition: {x: -0.074475005, y: -7.105427e-17, z: 3.907985e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3638138125297495235}
+  m_Father: {fileID: 4151908033690697974}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1090305924786176263
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5573374502313249322}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Toes_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5573374502313249322
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1090305924786176263}
+  m_LocalRotation: {x: -0.018120311, y: 0.008116634, z: -0.709917, w: 0.7040054}
+  m_LocalPosition: {x: 0.057819914, y: -0.037372787, z: 9.958345e-13}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7186304799171847994}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1197437208814552280
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7875291229791891490}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Toes_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7875291229791891490
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1197437208814552280}
+  m_LocalRotation: {x: -0.018120311, y: 0.008116634, z: -0.709917, w: 0.7040054}
+  m_LocalPosition: {x: -0.057819914, y: 0.037372787, z: -1.6821566e-12}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3143827667481314455}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1326115391991499537
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1813998751336141227}
+  - component: {fileID: 2208495813312490214}
+  - component: {fileID: 2208495813312490209}
+  m_Layer: 0
+  m_Name: Kovboy
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1813998751336141227
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1326115391991499537}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.009708494, y: -0.42, z: 0.27031994}
+  m_LocalScale: {x: 9, y: 9, z: 9}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8353730479980873163}
+  - {fileID: 5716201375007912690}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &2208495813312490214
+Animator:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1326115391991499537}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: ce43c1e2b3b47c744bfa84ab28edd2a5, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorControllerStateOnDisable: 0
+--- !u!114 &2208495813312490209
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1326115391991499537}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e4632a86333d4f4a8f312ca2c5a42d3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  leftHand: {fileID: 0}
+  rightHand: {fileID: 0}
+  _weapon: {fileID: 0}
+--- !u!1 &1355977188316915259
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4360090414233850289}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_ThumbFinger3_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4360090414233850289
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1355977188316915259}
+  m_LocalRotation: {x: 0.0003665949, y: -0.5801256, z: 0.00438349, w: 0.8145152}
+  m_LocalPosition: {x: 0.035666835, y: 4.4408918e-17, z: 1.0658141e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8005573464099930049}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1436772184058009111
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9024308704730654462}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_ThumbFinger3_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9024308704730654462
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1436772184058009111}
+  m_LocalRotation: {x: -0.0013387995, y: -0.2242647, z: 0.004190107, w: 0.97451836}
+  m_LocalPosition: {x: -0.035666835, y: 1.4210854e-16, z: -7.105427e-17}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 9035629138637486007}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1561194758958561361
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7973949432753842111}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Shoulder_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7973949432753842111
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1561194758958561361}
+  m_LocalRotation: {x: -0.16455233, y: 0.05256306, z: -0.30028638, w: 0.9380767}
+  m_LocalPosition: {x: 0.05157258, y: -8.029133e-15, z: -2.1316282e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 99446934182722173}
+  m_Father: {fileID: 432883070928367519}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1615245132415798575
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2576387646164172691}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Hip_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2576387646164172691
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1615245132415798575}
+  m_LocalRotation: {x: -0.3662893, y: 0.93045497, z: -0.0038183706, w: -0.008437165}
+  m_LocalPosition: {x: -0.022407038, y: 0.0003050865, z: -0.07389189}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6991328958130368302}
+  m_Father: {fileID: 9143222795810695248}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1804110759710226060
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6949163988872256240}
+  - component: {fileID: 4217460040430655119}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geosg_kl_ip
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6949163988872256240
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1804110759710226060}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 17
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &4217460040430655119
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1804110759710226060}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: -8987911450624398445, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.09977157, y: 0.07983643, z: 0.20979394}
+    m_Extent: {x: 0.073148526, y: 0.07660471, z: 0.080368415}
+  m_DirtyAABB: 0
+--- !u!1 &1878906533687587752
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1008209332911080244}
+  - component: {fileID: 2739628597174804420}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geosg_ayak_silindir
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1008209332911080244
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1878906533687587752}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 16
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &2739628597174804420
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1878906533687587752}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: -8597422358211080307, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: 0.115096375, y: -0.04288155, z: 0.07444915}
+    m_Extent: {x: 0.07773414, y: 0.07548093, z: 0.0051395036}
+  m_DirtyAABB: 0
+--- !u!1 &1886773420761927282
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7510127264804642967}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_root
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7510127264804642967
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1886773420761927282}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: -0.46923056}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 9143222795810695248}
+  m_Father: {fileID: 8353730479980873163}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2010705143459447076
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4339216631045592535}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_MiddleFinger2_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4339216631045592535
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2010705143459447076}
+  m_LocalRotation: {x: 0.0058585093, y: -0.232605, z: 0.02187783, w: 0.97230756}
+  m_LocalPosition: {x: 0.031101927, y: 0, z: 4.6185276e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2229090072352527810}
+  m_Father: {fileID: 4356188862913631466}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2090650322197375096
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6991328958130368302}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_HipPart1_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6991328958130368302
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2090650322197375096}
+  m_LocalRotation: {x: 0.0037773177, y: -0, z: -0, w: 0.9999929}
+  m_LocalPosition: {x: -0.035714068, y: 1.4921397e-15, z: -1.0743406e-13}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2073397903096634075}
+  m_Father: {fileID: 2576387646164172691}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2339834157667195523
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2996580543167022656}
+  - component: {fileID: 6443449767405228080}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geokafa_kurdale_sl
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2996580543167022656
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2339834157667195523}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 6
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &6443449767405228080
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2339834157667195523}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: -6403494465641197069, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.44557935, y: -0.30763257, z: -0.08429524}
+    m_Extent: {x: 0.061978087, y: 0.042763025, z: 0.077997}
+  m_DirtyAABB: 0
+--- !u!1 &2372767359273579629
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4327600187497167509}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_MiddleFinger2_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4327600187497167509
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2372767359273579629}
+  m_LocalRotation: {x: 0.0058585093, y: -0.232605, z: 0.02187783, w: 0.97230756}
+  m_LocalPosition: {x: -0.031101927, y: -1.4210854e-16, z: -3.0198067e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5345434730715002621}
+  m_Father: {fileID: 5270599825658414840}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2393225023879162085
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5098434566490808796}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Shoulder_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5098434566490808796
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2393225023879162085}
+  m_LocalRotation: {x: -0.1858745, y: 0.17647208, z: -0.33833387, w: 0.90544933}
+  m_LocalPosition: {x: -0.05157258, y: 7.8870245e-15, z: 4.6185276e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4151908033690697974}
+  m_Father: {fileID: 3695826862324668540}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3113745755203804814
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2715852284349001794}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_KneePart1_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2715852284349001794
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3113745755203804814}
+  m_LocalRotation: {x: -0.0045921197, y: 0, z: -0, w: 0.99998945}
+  m_LocalPosition: {x: -0.05075975, y: 5.684342e-16, z: -1.7763568e-17}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3143827667481314455}
+  m_Father: {fileID: 2073397903096634075}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3150795749947843352
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5716201375007912690}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Geometry
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5716201375007912690
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3150795749947843352}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5777775466359939284}
+  - {fileID: 7776931465728709912}
+  - {fileID: 199565940494707983}
+  - {fileID: 5384118120184163148}
+  - {fileID: 5084282438142961378}
+  - {fileID: 4252912999973901638}
+  - {fileID: 2996580543167022656}
+  - {fileID: 2594525820197634158}
+  - {fileID: 8110550763087078711}
+  - {fileID: 2230150482316000244}
+  - {fileID: 6392512001801857818}
+  - {fileID: 5975358629196128434}
+  - {fileID: 1869494131124933853}
+  - {fileID: 2367045905337336274}
+  - {fileID: 7620612428993042537}
+  - {fileID: 4361326734373954788}
+  - {fileID: 1008209332911080244}
+  - {fileID: 6949163988872256240}
+  - {fileID: 416048204245854513}
+  - {fileID: 333770944446971744}
+  - {fileID: 4929314843777959376}
+  - {fileID: 7710770339103144054}
+  m_Father: {fileID: 1813998751336141227}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3226009909836787320
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2229090072352527810}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_MiddleFinger3_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2229090072352527810
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3226009909836787320}
+  m_LocalRotation: {x: 0.0017321693, y: -0.22571489, z: 0.00531762, w: 0.97417736}
+  m_LocalPosition: {x: 0.0409962, y: -3.5527136e-17, z: 2.842171e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4339216631045592535}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3319737365536747760
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5975358629196128434}
+  - component: {fileID: 3252600329289565799}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geosac_bir
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5975358629196128434
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3319737365536747760}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 11
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &3252600329289565799
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3319737365536747760}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: -8128664986032140770, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.70797414, y: 0.19118246, z: -0.000000007450581}
+    m_Extent: {x: 0.0668478, y: 0.12518868, z: 0.063956656}
+  m_DirtyAABB: 0
+--- !u!1 &3424288342665150906
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2594525820197634158}
+  - component: {fileID: 1019677637016648155}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geokemer
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2594525820197634158
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3424288342665150906}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 7
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &1019677637016648155
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3424288342665150906}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: -3201995361535841435, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.039174907, y: 0.03688649, z: -0.00038160384}
+    m_Extent: {x: 0.115933605, y: 0.13139796, z: 0.16238196}
+  m_DirtyAABB: 0
+--- !u!1 &3456104988036330416
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 199565940494707983}
+  - component: {fileID: 4292546392733528994}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geodis
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &199565940494707983
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3456104988036330416}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &4292546392733528994
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3456104988036330416}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: ff4a76daf92a25f4ebac7d69607783ec, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: -4369474824610598594, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.3966933, y: 0.24341583, z: -0.0044890493}
+    m_Extent: {x: 0.048427224, y: 0.035894662, z: 0.10373075}
+  m_DirtyAABB: 0
+--- !u!1 &3457696126216784496
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7620612428993042537}
+  - component: {fileID: 2768860081659643952}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geosac_uc
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7620612428993042537
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3457696126216784496}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 14
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &2768860081659643952
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3457696126216784496}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 6383164736513690, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.77518296, y: -0.082686245, z: -0.000000007450581}
+    m_Extent: {x: 0.10034305, y: 0.108929366, z: 0.063956656}
+  m_DirtyAABB: 0
+--- !u!1 &3529915342280150238
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3143827667481314455}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Ankle_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3143827667481314455
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3529915342280150238}
+  m_LocalRotation: {x: -0.01071492, y: 0.004858072, z: -0.28942263, w: 0.9571291}
+  m_LocalPosition: {x: -0.05075975, y: 5.684342e-16, z: -1.7763568e-17}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7875291229791891490}
+  m_Father: {fileID: 2715852284349001794}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3574018469633088117
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8005573464099930049}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_ThumbFinger2_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8005573464099930049
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3574018469633088117}
+  m_LocalRotation: {x: -0.038831, y: -0.5436864, z: -0.036401052, w: 0.8375991}
+  m_LocalPosition: {x: 0.045361456, y: 1.5987211e-16, z: 1.4210854e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4360090414233850289}
+  m_Father: {fileID: 6016432496146408322}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3633461227405647022
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6624767838599210938}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Head_M
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6624767838599210938
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3633461227405647022}
+  m_LocalRotation: {x: 0, y: 0, z: 0.13197616, w: 0.9912529}
+  m_LocalPosition: {x: -0.10369876, y: 7.105427e-17, z: -8.4516676e-17}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 9025827124205045843}
+  - {fileID: 1974192868833514356}
+  - {fileID: 7261623624151056001}
+  m_Father: {fileID: 133117372804979941}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3990192962531991800
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3241573734811992898}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_KneePart1_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3241573734811992898
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3990192962531991800}
+  m_LocalRotation: {x: -0.0045921197, y: 0, z: -0, w: 0.99998945}
+  m_LocalPosition: {x: 0.05075975, y: -2.6102355e-11, z: 3.5527136e-17}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7186304799171847994}
+  m_Father: {fileID: 6234104894209626136}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3998562533608112360
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4014103618494596539}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Spine1_M
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4014103618494596539
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3998562533608112360}
+  m_LocalRotation: {x: 0, y: -0, z: -0.032039586, w: 0.9994866}
+  m_LocalPosition: {x: -0.043806568, y: -7.105427e-17, z: 1.6595543e-17}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 227833500885369982}
+  m_Father: {fileID: 9143222795810695248}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4021053962319984218
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5035770461910787588}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Hip_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5035770461910787588
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4021053962319984218}
+  m_LocalRotation: {x: 0.93045497, y: 0.36628935, z: 0.00843721, w: -0.0038183883}
+  m_LocalPosition: {x: -0.022407038, y: 0.0003050865, z: 0.07389189}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6833697502220720916}
+  m_Father: {fileID: 9143222795810695248}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4195355785967049826
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 432883070928367519}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Scapula_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &432883070928367519
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4195355785967049826}
+  m_LocalRotation: {x: 0.9279851, y: -0.028316388, z: 0.37066257, w: 0.025519775}
+  m_LocalPosition: {x: -0.10711912, y: 0.0015376286, z: 0.08912126}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7973949432753842111}
+  m_Father: {fileID: 4539208189986374774}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4226251687250179529
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7261623624151056001}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Jaw_M
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7261623624151056001
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4226251687250179529}
+  m_LocalRotation: {x: 0, y: 0, z: -0.86543405, w: 0.5010228}
+  m_LocalPosition: {x: 0.027574353, y: 0.079840235, z: -5.580888e-17}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6624767838599210938}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4282003696102926465
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5270599825658414840}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_MiddleFinger1_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5270599825658414840
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4282003696102926465}
+  m_LocalRotation: {x: 0.0012018093, y: -0.24398142, z: 0.0037763843, w: 0.96977186}
+  m_LocalPosition: {x: -0.058500357, y: -2.4868996e-16, z: 7.016609e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4327600187497167509}
+  m_Father: {fileID: 4396320513853228029}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4342285449737028743
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 133117372804979941}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Neck_M
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &133117372804979941
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4342285449737028743}
+  m_LocalRotation: {x: 0, y: -0, z: -0.032081284, w: 0.9994853}
+  m_LocalPosition: {x: -0.08750767, y: -2.1316282e-16, z: 4.168424e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6624767838599210938}
+  m_Father: {fileID: 4539208189986374774}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4364731998995211228
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9025827124205045843}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Eye_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9025827124205045843
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4364731998995211228}
+  m_LocalRotation: {x: 0, y: 0, z: -0.7198997, w: 0.6940781}
+  m_LocalPosition: {x: -0.18772453, y: 0.18621138, z: 0.03423012}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6624767838599210938}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4735019292488178792
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2073397903096634075}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Knee_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2073397903096634075
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4735019292488178792}
+  m_LocalRotation: {x: 0.0029340298, y: -0.002378991, z: 0.6298052, w: 0.776744}
+  m_LocalPosition: {x: -0.035714068, y: 7.4606985e-16, z: -1.07416293e-13}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2715852284349001794}
+  m_Father: {fileID: 6991328958130368302}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4857658900714366715
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 227833500885369982}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Spine2_M
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &227833500885369982
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4857658900714366715}
+  m_LocalRotation: {x: 0, y: -0, z: -0.053387642, w: 0.9985739}
+  m_LocalPosition: {x: -0.053293705, y: -9.237055e-16, z: -1.4506362e-18}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4539208189986374774}
+  m_Father: {fileID: 4014103618494596539}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4876660195199762362
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3244245667407112423}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Wrist_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3244245667407112423
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4876660195199762362}
+  m_LocalRotation: {x: 0.18251526, y: 0.21128073, z: -0.04062727, w: 0.9593738}
+  m_LocalPosition: {x: 0.037263554, y: 0, z: -1.2434498e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4356188862913631466}
+  - {fileID: 6016432496146408322}
+  m_Father: {fileID: 7418258366040933689}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4959422104353019316
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 416048204245854513}
+  - component: {fileID: 2214655736477531028}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geosl_ayak_demir
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &416048204245854513
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4959422104353019316}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 18
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &2214655736477531028
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4959422104353019316}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 6860905280109350648, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: 0.121366456, y: -0.033296563, z: -0.07461925}
+    m_Extent: {x: 0.05148871, y: 0.058270432, z: 0.005021926}
+  m_DirtyAABB: 0
+--- !u!1 &5041356596099866588
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5345434730715002621}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_MiddleFinger3_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5345434730715002621
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5041356596099866588}
+  m_LocalRotation: {x: 0.0017321693, y: -0.22571489, z: 0.00531762, w: 0.97417736}
+  m_LocalPosition: {x: -0.0409962, y: -1.0658141e-16, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4327600187497167509}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5097812445941043143
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4361326734373954788}
+  - component: {fileID: 7248826688215973990}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geosg_ayak_demir
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4361326734373954788
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5097812445941043143}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 15
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &7248826688215973990
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5097812445941043143}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: -8181713282368601556, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: 0.12137279, y: -0.03327798, z: 0.07461958}
+    m_Extent: {x: 0.05149504, y: 0.058289, z: 0.0050222315}
+  m_DirtyAABB: 0
+--- !u!1 &5139563692826842622
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 333770944446971744}
+  - component: {fileID: 7299440720096529002}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geosl_ayak_silindir
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &333770944446971744
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5139563692826842622}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 19
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &7299440720096529002
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5139563692826842622}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 9050691290794696153, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: 0.112472266, y: -0.04790204, z: -0.07435294}
+    m_Extent: {x: 0.07511002, y: 0.07046044, z: 0.005043298}
+  m_DirtyAABB: 0
+--- !u!1 &5522387030428443797
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4929314843777959376}
+  - component: {fileID: 587464284078813547}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geosl_kol_ip
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4929314843777959376
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5522387030428443797}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 20
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &587464284078813547
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5522387030428443797}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 3389394959685847429, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.12566271, y: 0.10191089, z: -0.21724257}
+    m_Extent: {x: 0.07277177, y: 0.07600528, z: 0.077876635}
+  m_DirtyAABB: 0
+--- !u!1 &5548401797626223632
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3638138125297495235}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_ElbowPart1_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3638138125297495235
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5548401797626223632}
+  m_LocalRotation: {x: 0.24216634, y: -0, z: -0, w: 0.97023475}
+  m_LocalPosition: {x: -0.037263554, y: -6.661338e-17, z: -1.0658141e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4396320513853228029}
+  m_Father: {fileID: 7277344827100858462}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5571460200534854855
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9035629138637486007}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_ThumbFinger2_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9035629138637486007
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5571460200534854855}
+  m_LocalRotation: {x: -0.021945087, y: -0.1817654, z: -0.048490167, w: 0.98190045}
+  m_LocalPosition: {x: -0.045361456, y: 1.4210854e-16, z: -2.842171e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 9024308704730654462}
+  m_Father: {fileID: 6489447302346837965}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5577838742968237022
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7418258366040933689}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_ElbowPart1_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7418258366040933689
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5577838742968237022}
+  m_LocalRotation: {x: 0.15541247, y: -0, z: -0, w: 0.98784965}
+  m_LocalPosition: {x: 0.037263554, y: -3.5527136e-17, z: -7.105427e-17}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3244245667407112423}
+  m_Father: {fileID: 621269975706727211}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5608226371422305254
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2230150482316000244}
+  - component: {fileID: 5803871687846396910}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_georozet_alt
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2230150482316000244
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5608226371422305254}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 9
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &5803871687846396910
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5608226371422305254}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: -1485152114920243619, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.12173092, y: 0.10228569, z: -0.0005501136}
+    m_Extent: {x: 0.08323857, y: 0.06310249, z: 0.06946883}
+  m_DirtyAABB: 0
+--- !u!1 &5618876403631162147
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 621269975706727211}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Elbow_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &621269975706727211
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5618876403631162147}
+  m_LocalRotation: {x: 0.030203689, y: 0.022608567, z: -0.5988233, w: 0.799992}
+  m_LocalPosition: {x: 0.074475005, y: 0, z: -1.7763567e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7418258366040933689}
+  m_Father: {fileID: 99446934182722173}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5638862016831284275
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 99446934182722173}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_ShoulderPart1_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &99446934182722173
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5638862016831284275}
+  m_LocalRotation: {x: 0.037728112, y: -0, z: -0, w: 0.999288}
+  m_LocalPosition: {x: 0.074475005, y: 0, z: -3.375078e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 621269975706727211}
+  m_Father: {fileID: 7973949432753842111}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5676937818802510205
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7186304799171847994}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Ankle_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7186304799171847994
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5676937818802510205}
+  m_LocalRotation: {x: -0.01071492, y: 0.004858072, z: -0.28942263, w: 0.9571291}
+  m_LocalPosition: {x: 0.05075975, y: -2.6101432e-11, z: -2.3966606e-13}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5573374502313249322}
+  m_Father: {fileID: 3241573734811992898}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5678103470903704887
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4252912999973901638}
+  - component: {fileID: 6087938340049989218}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geokafa_kurdale_sg
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4252912999973901638
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5678103470903704887}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 5
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &6087938340049989218
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5678103470903704887}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 4734258251294027529, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.41317734, y: -0.3056411, z: 0.06436587}
+    m_Extent: {x: 0.060717076, y: 0.0443359, z: 0.07982484}
+  m_DirtyAABB: 0
+--- !u!1 &5748692584392253312
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6392512001801857818}
+  - component: {fileID: 287136459388168008}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_georozet_ust
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6392512001801857818
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5748692584392253312}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 10
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &287136459388168008
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5748692584392253312}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 1682709216730569092, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.11175159, y: 0.14705195, z: 0.00036982074}
+    m_Extent: {x: 0.04922224, y: 0.013766646, z: 0.03847025}
+  m_DirtyAABB: 0
+--- !u!1 &5764756382064795177
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4151908033690697974}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_ShoulderPart1_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4151908033690697974
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5764756382064795177}
+  m_LocalRotation: {x: 0.08749042, y: -0, z: -0, w: 0.9961654}
+  m_LocalPosition: {x: -0.074475005, y: 0, z: 3.1974422e-16}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7277344827100858462}
+  m_Father: {fileID: 5098434566490808796}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5840016159509585070
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5384118120184163148}
+  - component: {fileID: 7624156196519983239}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geoip
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5384118120184163148
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5840016159509585070}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &7624156196519983239
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5840016159509585070}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 6781288422398946626, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.2241507, y: 0.034893636, z: -0.004851334}
+    m_Extent: {x: 0.09685786, y: 0.13593587, z: 0.19597429}
+  m_DirtyAABB: 0
+--- !u!1 &5896629827402266028
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2367045905337336274}
+  - component: {fileID: 8494088938701645563}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geosac_iki
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2367045905337336274
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5896629827402266028}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 13
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &8494088938701645563
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5896629827402266028}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: -3618205485072747640, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.76034117, y: 0.07801102, z: -0.000000007450581}
+    m_Extent: {x: 0.09579897, y: 0.11673279, z: 0.063956656}
+  m_DirtyAABB: 0
+--- !u!1 &6114668106419451812
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9143222795810695248}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Root_M
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9143222795810695248
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6114668106419451812}
+  m_LocalRotation: {x: 0.4936977, y: -0.50622386, z: -0.4936977, w: 0.50622386}
+  m_LocalPosition: {x: -3.975559e-17, y: 0.16893011, z: 0.0092108715}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5035770461910787588}
+  - {fileID: 2576387646164172691}
+  - {fileID: 4014103618494596539}
+  m_Father: {fileID: 7510127264804642967}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6266750505854835182
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8110550763087078711}
+  - component: {fileID: 6179354824310798113}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geokemer_demir
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8110550763087078711
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6266750505854835182}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 8
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &6179354824310798113
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6266750505854835182}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 8603205795564002385, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.059086993, y: 0.0874403, z: 0.013315525}
+    m_Extent: {x: 0.05896911, y: 0.036680073, z: 0.041902214}
+  m_DirtyAABB: 0
+--- !u!1 &6444109022776439011
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6489447302346837965}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_ThumbFinger1_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6489447302346837965
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6444109022776439011}
+  m_LocalRotation: {x: -0.37226015, y: 0.22319354, z: -0.36017466, w: 0.8257611}
+  m_LocalPosition: {x: -0.027663942, y: 0.023472132, z: 0.0010167283}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 9035629138637486007}
+  m_Father: {fileID: 4396320513853228029}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6469577952814066866
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6833697502220720916}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_HipPart1_L
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6833697502220720916
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6469577952814066866}
+  m_LocalRotation: {x: 0.0037773177, y: -0, z: -0, w: 0.9999929}
+  m_LocalPosition: {x: 0.035714068, y: -1.8365079e-11, z: -1.7012169e-13}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6234104894209626136}
+  m_Father: {fileID: 5035770461910787588}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6981503941651903522
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1869494131124933853}
+  - component: {fileID: 4560987543991990171}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geosac_dort
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1869494131124933853
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6981503941651903522}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 12
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &4560987543991990171
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6981503941651903522}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: -8309420999139084539, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.64030457, y: -0.20138714, z: -0.0023415089}
+    m_Extent: {x: 0.09837198, y: 0.10570973, z: 0.067513466}
+  m_DirtyAABB: 0
+--- !u!1 &7485395411933988911
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8353730479980873163}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_DeformationSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8353730479980873163
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7485395411933988911}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 0.14762281, y: 0.14762281, z: 0.14762281}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7510127264804642967}
+  m_Father: {fileID: 1813998751336141227}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7491164870328730693
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1974192868833514356}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Eye_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1974192868833514356
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7491164870328730693}
+  m_LocalRotation: {x: 0, y: 0, z: -0.7198997, w: 0.6940781}
+  m_LocalPosition: {x: -0.18772453, y: 0.18621138, z: -0.03423012}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6624767838599210938}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7791357078019538881
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5084282438142961378}
+  - component: {fileID: 5781604483352437180}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_geokafa_bez1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5084282438142961378
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7791357078019538881}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 4
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &5781604483352437180
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7791357078019538881}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: -8146677321149435723, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 6624767838599210938}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 6624767838599210938}
+  m_AABB:
+    m_Center: {x: -0.17313503, y: -0.02419585, z: 0}
+    m_Extent: {x: 0.12653683, y: 0.31981, z: 0.27907893}
+  m_DirtyAABB: 0
+--- !u!1 &7905646611537452890
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4396320513853228029}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Wrist_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4396320513853228029
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7905646611537452890}
+  m_LocalRotation: {x: 0.27228817, y: -0.093387395, z: -0.06771177, w: 0.9552764}
+  m_LocalPosition: {x: -0.037263554, y: 0, z: -7.105427e-17}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5270599825658414840}
+  - {fileID: 6489447302346837965}
+  m_Father: {fileID: 3638138125297495235}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &9027218482250178991
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3695826862324668540}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_Scapula_R
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3695826862324668540
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9027218482250178991}
+  m_LocalRotation: {x: 0.028316412, y: 0.927985, z: 0.025519785, w: -0.3706626}
+  m_LocalPosition: {x: -0.10711912, y: 0.0015376286, z: -0.08912126}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5098434566490808796}
+  m_Father: {fileID: 4539208189986374774}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &9144658372089763783
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7710770339103144054}
+  - component: {fileID: 5265587785693149755}
+  m_Layer: 0
+  m_Name: kovboy:kovboy_v2_kemer_icgeo
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7710770339103144054
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9144658372089763783}
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5716201375007912690}
+  m_RootOrder: 21
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!137 &5265587785693149755
+SkinnedMeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9144658372089763783}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 3
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 158822a38d4a6884389f6cc6f634a92f, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  serializedVersion: 2
+  m_Quality: 0
+  m_UpdateWhenOffscreen: 0
+  m_SkinnedMotionVectors: 1
+  m_Mesh: {fileID: 6285817652443360548, guid: c2695140d67cb694fb7641b75abcfdb8, type: 3}
+  m_Bones:
+  - {fileID: 3241573734811992898}
+  - {fileID: 5035770461910787588}
+  - {fileID: 6833697502220720916}
+  - {fileID: 7875291229791891490}
+  - {fileID: 6234104894209626136}
+  - {fileID: 3143827667481314455}
+  - {fileID: 7186304799171847994}
+  - {fileID: 5573374502313249322}
+  - {fileID: 3638138125297495235}
+  - {fileID: 6489447302346837965}
+  - {fileID: 9024308704730654462}
+  - {fileID: 4396320513853228029}
+  - {fileID: 4327600187497167509}
+  - {fileID: 7277344827100858462}
+  - {fileID: 5270599825658414840}
+  - {fileID: 5345434730715002621}
+  - {fileID: 9035629138637486007}
+  - {fileID: 432883070928367519}
+  - {fileID: 3244245667407112423}
+  - {fileID: 2229090072352527810}
+  - {fileID: 7973949432753842111}
+  - {fileID: 99446934182722173}
+  - {fileID: 621269975706727211}
+  - {fileID: 4356188862913631466}
+  - {fileID: 7418258366040933689}
+  - {fileID: 4339216631045592535}
+  - {fileID: 2715852284349001794}
+  - {fileID: 6016432496146408322}
+  - {fileID: 8005573464099930049}
+  - {fileID: 2576387646164172691}
+  - {fileID: 6991328958130368302}
+  - {fileID: 4360090414233850289}
+  - {fileID: 2073397903096634075}
+  - {fileID: 9143222795810695248}
+  - {fileID: 4539208189986374774}
+  - {fileID: 133117372804979941}
+  - {fileID: 6624767838599210938}
+  - {fileID: 227833500885369982}
+  - {fileID: 4014103618494596539}
+  - {fileID: 3695826862324668540}
+  - {fileID: 5098434566490808796}
+  - {fileID: 4151908033690697974}
+  m_BlendShapeWeights: []
+  m_RootBone: {fileID: 9143222795810695248}
+  m_AABB:
+    m_Center: {x: -0.046920717, y: 0.09794967, z: -0.0005361326}
+    m_Extent: {x: 0.04718367, y: 0.018652085, z: 0.016288769}
+  m_DirtyAABB: 0
